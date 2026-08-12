@@ -204,7 +204,7 @@ Password: `emo` (change `OTA_PASSWORD` before flashing)
 | Time | NTP (`pool.ntp.org`) | ❌ |
 | Weather | [Open-Meteo](https://open-meteo.com) | ❌ |
 | F1 Standings | [Jolpica/Ergast](https://jolpi.ca) | ❌ |
-| F1 Live | [OpenF1](https://openf1.org) + [f1dash.net](https://f1dash.net) | ❌ |
+| F1 Live | [OpenF1](https://openf1.org) | ❌ |
 | Music | Spotify Web API | ✅ Free dev account |
 
 ---
