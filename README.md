@@ -7,7 +7,15 @@ An ESP32-powered desktop robot with an OLED face that reacts to moods, shows liv
 ![License](https://img.shields.io/badge/license-MIT-orange?style=flat-square)
 
 ---
+## Star History
 
+<a href="https://www.star-history.com/?repos=denuwanbogoda33%2Fesp-emo&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=denuwanbogoda33/esp-emo&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=denuwanbogoda33/esp-emo&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=denuwanbogoda33/esp-emo&type=date&legend=top-left" />
+ </picture>
+</a>
 ## ✨ Features
 
 - **Animated OLED eyes** — 11 moods (happy, sad, angry, love, excited, sleepy, surprised, curious, proud, scared, idle) with smooth animations and auto blink
